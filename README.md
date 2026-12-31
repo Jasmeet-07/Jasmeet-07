@@ -1,148 +1,166 @@
+# 👋 Hey, I'm Jasmeet Singh
 
-<!-- ================= HERO SECTION ================= -->
+### Software Developer | Full Stack Developer | Java Enthusiast
 
-<div align="center">
+\<p align="left">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=58A6FF&width=650&lines=Building+Ideas+Into+Reality.;Exploring+Full+Stack+Development.;Learning+Java+%26+Backend+Engineering.;Creating+Technology+That+Matters](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=21\&duration=3000\&pause=1000\&color=58A6FF\&width=650\&lines=Building+Ideas+Into+Reality.;Exploring+Full+Stack+Development.;Learning+Java+%26+Backend+Engineering.;Creating+Technology+That+Matters)." alt="Typing SVG" />
+\</p>
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=250&text=Jasmeet%20Singh&fontSize=65&fontColor=ffffff&stroke=00C9FF&strokeWidth=2&animation=fadeIn&color=0:0f172a,50:172554,100:164e63" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Computer+Science+Engineering+Student;Developer+%7C+Problem+Solver;Building+Ideas+Into+Reality;Always+Learning+Something+New" />
-
-<br/>
-
-<a href="https://www.jasmeet.cv">
-  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/jasmeet-singh-142748326/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://github.com/Jasmeet-07">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Jasmeet-07&style=flat-square&color=0EA5E9&label=PROFILE+VIEWS" />
-
-</div>
+\<p align="left">
+&#x20; \<a href="[https://github.com/Jasmeet-07](https://github.com/Jasmeet-07)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Jasmeet--07-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Jasmeet--07-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.jasmeet.cv](https://www.jasmeet.cv)">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-58A6FF?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio"/>
+&#x20; \</a>
+&#x20; \<a href="[https://linkedin.com/in/jasmeet-singh-142748326/](https://linkedin.com/in/jasmeet-singh-142748326/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>
+&#x20; \</a>
+\</p>
 
 ---
 
-<!-- ================= ABOUT ME ================= -->
+## 💫 About Me
 
-## ◈ About Me
+I'm **Jasmeet Singh**, a Computer Science and Engineering student at **Chandigarh University**, passionate about software development, modern web technologies, and building practical digital solutions.
 
-<img align="right" width="180" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" />
+I enjoy transforming ideas into functional applications while continuously improving my technical and problem-solving skills.
 
-Hey! I'm **Jasmeet Singh**, a Computer Science Engineering student at **Chandigarh University (2024–2028)**.
+- 🎓 B.Tech in Computer Science & Engineering — Chandigarh University.
+- 📅 Expected Graduation: 2028.
+- 💻 Interested in Full Stack and Java Development.
+- 🌐 Exploring modern frontend and backend technologies.
+- 🔐 Interested in application security and database-driven systems.
+- 🚀 Building projects that combine creativity, technology, and real-world problem-solving.
+- 🤝 Experienced in student leadership, coordination, and technical event operations.
 
-I enjoy creating practical applications, exploring modern technologies, and turning ideas into real-world projects.
-
-- 🎓 Third-year CSE student
-- 💻 Interested in Full Stack Development
-- 🚀 Building projects through hands-on learning
-- 🌱 Continuously exploring new technologies
-- 🤝 Open to collaboration and new opportunities
-
-<br clear="right"/>
+**My philosophy:** Learn continuously. Build consistently. Improve every day.
 
 ---
 
-<!-- ================= TECH STACK ================= -->
+## 🛠️ Tech Stack & Tools
 
-## ◈ Tech Stack
+### Programming Languages
 
-<div align="center">
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,js,sql](https://skillicons.dev/icons?i=java,js,sql)" />
+\</p>
 
-### Languages
+### Frontend Development
 
-<img src="https://skillicons.dev/icons?i=java,js,html,css,mysql" />
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,vite](https://skillicons.dev/icons?i=html,css,react,vite)" />
+\</p>
 
-### Frameworks & Technologies
+### Backend & Database
 
-<img src="https://skillicons.dev/icons?i=react,threejs,tailwind" />
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=spring,mysql](https://skillicons.dev/icons?i=spring,mysql)" />
+\</p>
 
-### Tools & Platforms
+### Developer Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" />
-
-</div>
-
----
-
-<!-- ================= PROJECTS ================= -->
-
-## ◈ Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/Jasmeet-07/FinTrack">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Jasmeet-07&repo=FinTrack&theme=tokyonight&hide_border=true" />
-</a>
-
-<a href="https://github.com/Jasmeet-07/Automatic-board-Cleaner">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Jasmeet-07&repo=Automatic-board-Cleaner&theme=tokyonight&hide_border=true" />
-</a>
-
-<a href="https://github.com/jasmeet57/Student-and-Hostel-management">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=jasmeet57&repo=Student-and-Hostel-management&theme=tokyonight&hide_border=true" />
-</a>
-
-</div>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman](https://skillicons.dev/icons?i=git,github,vscode,postman)" />
+\</p>
 
 ---
 
-<!-- ================= GITHUB ANALYTICS ================= -->
+## 🚀 Featured Projects
 
-## ◈ GitHub Analytics
+### 01. FinSight — Personal Finance & Spending Analytics Platform
 
-<div align="center">
+An evolving personal finance platform focused on helping users track transactions, understand spending patterns, plan budgets, and visualize financial insights.
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Jasmeet-07&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+**Technologies:** React.js, Java, Spring Boot, MySQL.
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jasmeet-07&layout=compact&theme=tokyonight&hide_border=true" />
+[View Repository](https://github.com/Jasmeet-07/FinTrack)
 
-<br/><br/>
+### 02. Automatic Whiteboard Cleaning System
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Jasmeet-07&theme=tokyonight&hide_border=true" />
+A hardware-based automatic whiteboard cleaning solution using RF remote control and relay logic.
 
-</div>
+**Technologies:** RF Remote, Relay Logic, DC Gear Motors, Limit Switches.
+
+[View Repository](https://github.com/Jasmeet-07/Automatic-board-Cleaner)
+
+### 03. Student & Hostel System
+
+A student and hostel-focused application with student, warden, and administrative modules.
+
+**Technologies:** Refer to the repository documentation.
+
+[View Repository](https://github.com/Jasmeet-07/Student-and-Hostel-management)
+
+### 04. CampusConnect
+
+A campus-oriented project focused on separate student, faculty, and administrative experiences.
+
+**Technologies:** Under development.
+
+[Explore My Repositories](https://github.com/Jasmeet-07?tab=repositories)
 
 ---
 
-<!-- ================= CONTRIBUTION GRAPH ================= -->
+## 💼 Experience & Leadership
 
-## ◈ Contribution Activity
+### Web Development Intern
 
-<div align="center">
+**Virtus Erra Technologies** | May – July 2026
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Jasmeet-07&bg_color=0d1117&color=38bdf8&line=6366f1&point=ffffff&area=true&hide_border=true" width="100%" />
+- Worked on a Student Management System.
+- Developed frontend functionality using HTML, CSS, and JavaScript.
+- Gained practical experience in web development workflows.
 
-</div>
+### Student Leadership & Campus Activities
+
+- Student Coordinator & Co-Lead — AI Fest 2026.
+- Student Executive — Academic Affairs, Chandigarh University.
+- IPR Coordinator — Institution's Innovation Council, Chandigarh University.
+- Participated in campus operations, student coordination, and innovation initiatives.
 
 ---
 
-<!-- ================= CONNECT ================= -->
+## 🏆 GitHub Statistics
 
-## ◈ Let's Connect
+\<p align="center">
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Jasmeet-07&show_icons=true&theme=transparent&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Jasmeet-07\&show_icons=true\&theme=transparent\&hide_border=true\&rank_icon=github\&include_all_commits=true)" alt="GitHub Statistics"/>
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Jasmeet-07&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Jasmeet-07\&layout=compact\&theme=transparent\&hide_border=true)" alt="Top Languages"/>
+\</p>
 
-<div align="center">
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=Jasmeet-07&theme=transparent&hide_border=true](https://streak-stats.demolab.com?user=Jasmeet-07\&theme=transparent\&hide_border=true)" alt="GitHub Contribution Streak"/>
+\</p>
 
-<a href="https://www.jasmeet.cv">
-  <img src="https://img.shields.io/badge/🌐_Portfolio-jasmeet.cv-0EA5E9?style=for-the-badge" />
-</a>
+---
 
-<a href="https://www.linkedin.com/in/jasmeet-singh-142748326/">
-  <img src="https://img.shields.io/badge/LinkedIn-Jasmeet_Singh-0077B5?style=for-the-badge&logo=linkedin" />
-</a>
+## 📈 Contribution Activity
 
-<a href="mailto:">
-  <img src="https://img.shields.io/badge/Let's_Connect-Get_in_Touch-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Jasmeet-07&theme=github-compact&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=Jasmeet-07\&theme=github-compact\&hide_border=true\&area=true)" width="100%" alt="Contribution Activity"/>
+\</p>
 
-<br/><br/>
+---
 
-### "Code. Create. Innovate. Repeat."
+## 🎯 Current Focus
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:172554,100:164e63&height=120&section=footer" width="100%" />
+- Strengthening Java and Spring Boot fundamentals.
+- Building full-stack web applications.
+- Improving database design and SQL skills.
+- Exploring secure authentication and application development.
+- Developing portfolio-worthy software projects.
+- Preparing for software engineering opportunities.
 
-</div>
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with developers, learning from experienced professionals, collaborating on projects, and exploring new opportunities.
+
+\<p align="left">   \<a href="[https://www.jasmeet.cv](https://www.jasmeet.cv)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit-161B22?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-161B22?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/>   \</a>   \<a href="[https://linkedin.com/in/jasmeet-singh-142748326/](https://linkedin.com/in/jasmeet-singh-142748326/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)"/>   \</a>   \<a href="mailto\:finsight.verify4you\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a> \</p>
+
+---
+
+\<p align="center">   \<b>Thanks for visiting my profile!\</b>   \<br/>   \<i>Building today. Innovating tomorrow. 🚀\</i> \</p>
+
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123B65,100:58A6FF&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0D1117,50:123B65,100:58A6FF\&height=110\&section=footer)" width="100%" alt="Footer"/> \</p>
